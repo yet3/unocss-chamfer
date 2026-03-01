@@ -1,0 +1,41 @@
+{
+	"name": "@yet3/unocss-chamfer",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"type": "module",
+	"license": "MIT",
+	"author": "yet3",
+	"description": "UnoCSS rules for chamfered corners",
+	"version": "1.0.0",
+	"private": false,
+	"scripts": {
+		"build": "vite build",
+		"test": "vitest",
+		"prepare": "vite build",
+		"prepublishOnly": "vitest run && bun run prepare"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.4.4",
+		"browserslist": "^4.28.1",
+		"typescript": "^5.9.3",
+		"vite": "7.3.1",
+		"vite-plugin-dts": "^4.5.4",
+		"vite-tsconfig-paths": "^6.1.1",
+		"vitest": "^4.0.18"
+	},
+	"peerDependencies": {
+		"unocss": "^66.6.2"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/yet3/unocss-chamfer.git"
+	},
+	"bugs": {
+		"url": "https://github.com/yet3/unocss-chamfer/issues"
+	},
+	"homepage": "https://github.com/yet3/unocss-chamfer#readme",
+	"files": [
+		"dist",
+		"README.md"
+	]
+}
